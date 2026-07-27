@@ -1,0 +1,2 @@
+item_id,type,title_or_statement,cause_or_basis,event_or_detail,impact,probability,priority_or_rating,response_or_next_action,trigger_or_dependency,owner,due_or_review_date,status,residual_risk,evidence,affected_artifacts
+RAID-001,Risk,,,,,,,,,,,,,,

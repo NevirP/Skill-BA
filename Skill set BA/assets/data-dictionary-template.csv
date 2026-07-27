@@ -1,0 +1,2 @@
+metric_id,name,metric_type,business_definition,business_purpose,decision_or_action,grain,dimensions,numerator,denominator,formula,source_of_truth,source_system,source_object,source_field,time_basis,timezone,status_inclusion,null_default,unit_format,rounding,refresh,latency,historical_behavior,ui_behavior,quality_validation,guardrail,owner,approver,evidence_status,definition_version,effective_date,example
+MET-001,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,

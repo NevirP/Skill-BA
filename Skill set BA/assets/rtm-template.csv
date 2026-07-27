@@ -1,0 +1,2 @@
+business_need_id,objective_id,requirement_id,business_rule_id,process_or_design_ref,backlog_item_id,acceptance_criteria_id,test_case_id,release,verification_status,outcome_metric_id,source,owner,notes
+NEED-001,OBJ-001,REQ-001,,,,,,,,,,,

@@ -1,0 +1,2 @@
+requirement_id,level,type,title_or_statement,rationale_value,source,source_status,owner,approver,priority,status,version,scope_release,dependencies,assumptions,business_rule_refs,acceptance_refs,design_or_story_refs,test_refs,notes
+REQ-001,,,,,,,,,,,,,,,,,,,

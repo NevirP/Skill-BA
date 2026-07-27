@@ -1,0 +1,4 @@
+interface:
+  display_name: "Conative Senior Business Analyst"
+  short_description: "End-to-end Senior BA for Conative delivery"
+  default_prompt: "Use $conative-senior-ba to turn this business need into an evidence-based, implementation-ready BA deliverable."
